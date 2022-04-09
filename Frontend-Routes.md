@@ -1,18 +1,19 @@
 ```
 /signup
-Sign Up Page
+Sign up page
 ```
 ```
 /login
-Log In Page
+Login page
 ```
 ```
 /
-Home Page
+Home page
 ```
 ```
 /notes
 Notes page displaying all user's notes
+```
 ```
 /notes/:noteId
 Individual note's page
